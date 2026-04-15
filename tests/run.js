@@ -27,6 +27,10 @@ import './suites/values.test.js';
 import './suites/colors.test.js';
 import './suites/eases.test.js';
 import './suites/leaks.test.js';
+import './suites/helpers.test.js';
+import './suites/clock.test.js';
+import './suites/timer.test.js';
+import './suites/number-utils.test.js';
 
 mocha.checkLeaks();
 mocha.run();
